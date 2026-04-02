@@ -70,7 +70,7 @@ def bench_mystere_mod(n):
     return temps_min, temps_max, temps_total / nb
 
 
-def run_exercice_1_1(max_minutes=1):
+def run_exercice_1_1(max_minutes=3):
     """
     Lance les tests pour toutes les valeurs de n >= 1,
     s'arrête quand le temps cumulé dépasse max_minutes minutes.
